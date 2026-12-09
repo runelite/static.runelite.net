@@ -3,18 +3,18 @@
         {
             "diffs": [
                 {
-                    "from": "client-1.13.8.jar",
-                    "fromHash": "367f23015ca1f18ce21bb6abd89cabd0b0fe732a82e5df82ca41c303968e293d",
-                    "hash": "8b15785267965ffe47e5937e882a3f662fca2f3c2c4da128275e175f8dee246f",
-                    "name": "client-1.13.9.jar",
-                    "path": "https://repo.runelite.net/diffs/client-1.13.8.jar-client-1.13.9.jar.apdiff.gz.jar",
-                    "size": 37141
+                    "from": "client-1.13.9.jar",
+                    "fromHash": "f551c278258489b8a3f2a8b2ba5b2a87a5af143d1f34d94e0e65436648e702f4",
+                    "hash": "ad46eaefafee747e678164dae0e15ee19e9111e38f4007df4a3c0f73be114d84",
+                    "name": "client-1.13.10.jar",
+                    "path": "https://repo.runelite.net/diffs/client-1.13.9.jar-client-1.13.10.jar.apdiff.gz.jar",
+                    "size": 84646
                 }
             ],
-            "hash": "f551c278258489b8a3f2a8b2ba5b2a87a5af143d1f34d94e0e65436648e702f4",
-            "name": "client-1.13.9.jar",
-            "path": "https://repo.runelite.net/net/runelite/client/1.13.9/client-1.13.9.jar",
-            "size": 5340989
+            "hash": "d7d0974b664658ae1436e09e17e71b8f51890ab7c8d034b7d6929c958875ae22",
+            "name": "client-1.13.10.jar",
+            "path": "https://repo.runelite.net/net/runelite/client/1.13.10/client-1.13.10.jar",
+            "size": 5369793
         },
         {
             "hash": "9babfe143f77a37841fe6106f20ba9a6119d51ffd5d132c5e405a339bc673ce7",
@@ -161,9 +161,9 @@
             "size": 238152
         },
         {
-            "hash": "f71d1ccce493bdf74c5c3e46eaf8001b0e79cf1701fd3199245c9a0a0921eaf3",
-            "name": "injected-client-1.13.9.jar",
-            "path": "https://repo.runelite.net/net/runelite/injected-client/1.13.9/injected-client-1.13.9.jar",
+            "hash": "61a4e006b3f830073fd4a5830faa7f430cc1d8bba4ea4b40e9822cb105c22a94",
+            "name": "injected-client-1.13.10.jar",
+            "path": "https://repo.runelite.net/net/runelite/injected-client/1.13.10/injected-client-1.13.10.jar",
             "size": 4349105
         },
         {
@@ -348,17 +348,17 @@
         {
             "diffs": [
                 {
-                    "from": "runelite-api-1.13.8-runtime.jar",
-                    "fromHash": "c0090f5831ecb5464389b6486770d3af4ffd4f458b2f291e835a7ae63a7d2a6c",
-                    "hash": "62ac687bf67acb0b8514bd8a2cd4260bf5b1a5b6e838cb8744b41254f71c8dec",
-                    "name": "runelite-api-1.13.9-runtime.jar",
-                    "path": "https://repo.runelite.net/diffs/runelite-api-1.13.8-runtime.jar-runelite-api-1.13.9-runtime.jar.apdiff.gz.jar",
-                    "size": 1341
+                    "from": "runelite-api-1.13.9-runtime.jar",
+                    "fromHash": "4043e2a811873fa3801c8d976887798bb6d9e3fc7432d495494323058169f339",
+                    "hash": "af6d1a496eeaea918f8f6f441ab6565c61a240ebbc74e4a7394f0ab166465cd6",
+                    "name": "runelite-api-1.13.10-runtime.jar",
+                    "path": "https://repo.runelite.net/diffs/runelite-api-1.13.9-runtime.jar-runelite-api-1.13.10-runtime.jar.apdiff.gz.jar",
+                    "size": 361
                 }
             ],
             "hash": "4043e2a811873fa3801c8d976887798bb6d9e3fc7432d495494323058169f339",
-            "name": "runelite-api-1.13.9-runtime.jar",
-            "path": "https://repo.runelite.net/net/runelite/runelite-api/1.13.9/runelite-api-1.13.9-runtime.jar",
+            "name": "runelite-api-1.13.10-runtime.jar",
+            "path": "https://repo.runelite.net/net/runelite/runelite-api/1.13.10/runelite-api-1.13.10-runtime.jar",
             "size": 275695
         }
     ],
@@ -438,5 +438,5 @@
             "version": "2.6.7"
         }
     ],
-    "version": "1.13.9"
+    "version": "1.13.10"
 }
